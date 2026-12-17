@@ -56,7 +56,6 @@ use Stat::*;
 // What address should instruction be fetched at?
 // We use D.icode because we use the icode in the last cycle to determine the
 // next PC.
-// 2400013191 张扬皓
 u64 f_pc = [
     // Call.  Use instruction constant
     // If the previous instruction is CALL, the constant value should be the next PC
